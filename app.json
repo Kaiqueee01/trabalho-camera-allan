@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Galeria de Imagens com Mapa e SQLite",
+    "slug": "galeria-imagens-mapa-sqlite",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "galeriaimagensmapasqlite",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Permita o uso da camera para cadastrar novas imagens.",
+        "NSPhotoLibraryUsageDescription": "Permita o acesso a galeria para escolher imagens.",
+        "NSLocationWhenInUseUsageDescription": "Permita a localizacao para associar cada imagem ao mapa."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "READ_MEDIA_IMAGES",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permita o acesso a galeria para escolher imagens.",
+          "cameraPermission": "Permita o uso da camera para cadastrar novas imagens."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Permita a localizacao para associar cada imagem ao mapa."
+        }
+      ],
+      "expo-font",
+      "expo-sqlite"
+    ]
+  }
+}
